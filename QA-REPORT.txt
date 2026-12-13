@@ -1,0 +1,9 @@
+ZoraShop V22 — QA
+Source: ZoraShop-V21-Touch-Scroll-Refinement.zip.
+PASS: Node syntax check all JS; PostCSS parse; 12 product records and all 32 local view references; index local file references; no byte-identical duplicate files; flat ZIP structure.
+PASS: Chromium in-memory, reduced-motion mobile 390x844: real CDP touch swipes from garments and empty rail area (~216 px each); hero and Outfit Edit scroll cues; modal reopen scroll reset; four remaining Our Story sections; collections, lookbook, story, visit, shopping guide and checkout routes; no horizontal overflow; no uncaught errors.
+PASS: Chromium in-memory normal-motion desktop: neighbour card press isolation; testimonial animation running; home no horizontal overflow at 320x568, 768x1024 and 1440x900; product link routing; no uncaught errors.
+PASS: Chromium in-memory commerce: search, low-price sorting, price filter, reset and filter indicator; wishlist; size guide returning to selected size; adding matching variants merges correctly and distinct sizes remain separate; quantity and removal; correct subtotal Rp537.000 for three Rp179.000 items; checkout summary copy/manual fallback; all 12 product pages and 32 selectable views; no uncaught errors.
+LIMITS: Browser navigation to test origin blocked by environment. In-memory QA embeds garment images, CSS and scripts. LocalStorage across real page reload and hosted deployment not verified. Physical touch hardware, mobile browser address bar, Firefox, Safari, actual map/WhatsApp, OS-native selection styles, Lighthouse and exhaustive cross-viewport visual regression not tested. No guarantee of zero bugs. No real payments in demo.
+
+V23 incremental QA: Chromium computed dimensions, radius, gradient and SVG canvas match at 320, 390, 768, 1024, 1120 px and 1440 px with drawer-reflow class. No JS changed. Full commerce regression and physical-device tests not repeated.
